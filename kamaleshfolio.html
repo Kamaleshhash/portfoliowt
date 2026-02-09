@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kamalesh | Interactive Code Portfolio</title>
+
+    <style>
+        * { box-sizing: border-box; }
+
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', sans-serif;
+            background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+            color: #e8f5f5;
+        }
+
+        header {
+            text-align: center;
+            padding: 70px 20px;
+            animation: fadeIn 2s ease;
+        }
+
+        /* PROFILE IMAGE */
+        .profile-img {
+            width: 160px;
+            height: 160px;
+            border-radius: 50%;
+            border: 5px solid #00ffcc;
+            object-fit: cover;
+            box-shadow: 0 0 30px rgba(0,255,204,0.7);
+            margin-bottom: 20px;
+            transition: transform 0.4s;
+        }
+
+        .profile-img:hover {
+            transform: scale(1.08);
+        }
+
+        header h1 {
+            font-size: 3rem;
+            margin: 10px 0;
+            color: #00ffcc;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            color: #b2dfdb;
+        }
+
+        nav {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        nav a {
+            margin: 0 15px;
+            color: #00ffcc;
+            text-decoration: none;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #ffffff;
+        }
+
+        section {
+            background: rgba(0, 0, 0, 0.45);
+            margin: 30px auto;
+            padding: 25px;
+            width: 85%;
+            max-width: 900px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.6);
+            animation: slideUp 1.5s ease;
+        }
+
+        h2 {
+            border-bottom: 2px solid #00ffcc;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+            color: #00ffcc;
+        }
+
+        .skills span {
+            display: inline-block;
+            background: #00ffcc;
+            color: #003333;
+            padding: 8px 15px;
+            border-radius: 20px;
+            margin: 5px;
+            font-size: 0.9rem;
+            font-weight: bold;
+        }
+
+        .project {
+            background: rgba(255, 255, 255, 0.08);
+            padding: 15px;
+            border-radius: 10px;
+            margin-bottom: 15px;
+            transition: transform 0.3s, background 0.3s;
+        }
+
+        .project:hover {
+            transform: translateY(-6px);
+            background: rgba(0, 255, 204, 0.2);
+        }
+
+        a {
+            color: #00ffcc;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            font-size: 0.9rem;
+            color: #a7cfcf;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        @keyframes slideUp {
+            from { transform: translateY(40px); opacity: 0; }
+            to { transform: translateY(0); opacity: 1; }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <!-- 🔽 ADD YOUR IMAGE PATH HERE -->
+    <img src="WhatsApp Image 2026-02-09 at 4.38.52 PM.jpeg" alt="Kamalesh Photo" class="profile-img">
+
+    <h1>👋 Hi, I'm Kamalesh K</h1>
+    <p>Aspiring Software Developer | Java | C | Python | Data Structures</p>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#education">Education</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+    <h2>About Me</h2>
+    <p>
+        I'm a college student from Namakkal who loves coding and problem-solving.
+        I enjoy learning Java, C programming, Python and building simple real-world projects.
+    </p>
+</section>
+
+<section id="education">
+    <h2>Education</h2>
+    <p><strong>Degree:</strong> B.Tech (Artificial Intelligence and Data Science)</p>
+    <p><strong>College:</strong> K.S. Rangasamy College of Technology, Tiruchengode</p>
+    <p><strong>Location:</strong> Namakkal</p>
+    <p><strong>Year of Graduation:</strong> 2028</p>
+</section>
+
+<section id="skills">
+    <h2>Skills</h2>
+    <div class="skills">
+        <span>C</span>
+        <span>Java</span>
+        <span>Data Structures</span>
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>Python</span>
+        <span>AI Basics</span>
+        <span>MySQL</span>
+    </div>
+</section>
+
+<section id="projects">
+    <h2>Projects</h2>
+
+    <div class="project">
+        <h3>🚆 Train Ticket Reservation System</h3>
+        <p>Java multithreading project simulating real-time ticket booking.</p>
+    </div>
+
+    <div class="project">
+        <h3>📚 Library Management System</h3>
+        <p>Java + JDBC project with database connectivity and CRUD operations.</p>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact</h2>
+    <p><strong>Email:</strong> <a href="mailto:kamalesh00711@gmail.com">kamalesh00711@gmail.com</a></p>
+    <p><strong>Phone:</strong> +91 887023606</p>
+    <p><strong>GitHub:</strong> <a href="https://github.com/Kamaleshhash">https://github.com/Kamaleshhash</a></p>
+    <p><strong>LinkedIn:</strong> <a href="https://linkedin.com/in/kamalesh-k-75924b304">linkedin.com/in/kamalesh-k-75924b304</a></p>
+</section>
+
+<footer>
+    © 2026 Kamalesh K | Built with 💚 and Code
+</footer>
+
+</body>
+</html>
